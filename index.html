@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>劉安宇 (Albert A.Y. Liu) | 資安合規諮詢顧問 · CISSP · CISA · CISM · SecurityX</title>
-  <meta name="description" content="劉安宇（Albert A.Y. Liu / ANYU LIU），現任智慧資安科技（uniXecure，精誠集團體系）資安合規事業處諮詢顧問。擁有 25 年以上 IT/ICT/IS 架構與資安實務經驗，具備 CISSP、CISA、CISM、CompTIA SecurityX、CCIE Enterprise、PMP、PMI-ACP 等專業認證，專精企業資安治理、NIST CSF、AI 安全與零信任架構。" />
+  <meta name="description" content="劉安宇（Albert A.Y. Liu / ANYU LIU），現任智慧資安科技（uniXecure，精誠集團體系）資安合規事業處諮詢顧問。擁有 25 年以上 IT/ICT/IS 架構與資安實務經驗，具備 CISSP、CISA、CISM、CompTIA SecurityX、CCIE Enterprise、PMP、PMI-ACP 等專業認證，專精企業資安治理、NIST CSF、AI 安全與零信任架構，持有零信任發明專利 I942289，主導之 ZTMM 方法論通過 TWISA 第三方驗證。" />
   <meta name="keywords" content="劉安宇, Albert A.Y. Liu, ANYU LIU, 智慧資安, uniXecure, 精誠集團, 資安合規諮詢顧問, CISSP, CISA, CISM, CompTIA SecurityX, CCIE, PMP, PMI-ACP, AI Security, NIST CSF, 零信任架構" />
   <meta name="author" content="劉安宇 (Albert A.Y. Liu)" />
   <meta name="robots" content="index, follow" />
@@ -50,6 +50,10 @@
       "Security Architecture & Engineering",
       "Enterprise Network Architecture"
     ],
+    "award": [
+      "中華民國發明專利 I942289：業務風險驅動之零信任動態驗證技術（Risk-Adaptive Zero Trust Authentication），2026",
+      "ZTMM 零信任成熟度評估方法論暨實務成果：TWISA 第三方專業審查方法論驗證與實務結果驗證雙項通過，2026"
+    ],
     "hasCredential": [
       { "@type": "EducationalOccupationalCredential", "name": "CISSP", "credentialCategory": "Cybersecurity" },
       { "@type": "EducationalOccupationalCredential", "name": "CISA", "credentialCategory": "Information Systems Audit" },
@@ -62,7 +66,8 @@
       { "@type": "EducationalOccupationalCredential", "name": "Certified Threat Intelligence Analyst (CTIA)", "credentialCategory": "Threat Intelligence" },
       { "@type": "EducationalOccupationalCredential", "name": "CCIE Enterprise", "credentialCategory": "Networking Architecture" },
       { "@type": "EducationalOccupationalCredential", "name": "PMP", "credentialCategory": "Project Management" },
-      { "@type": "EducationalOccupationalCredential", "name": "PMI-ACP", "credentialCategory": "Agile Project Management" }
+      { "@type": "EducationalOccupationalCredential", "name": "PMI-ACP", "credentialCategory": "Agile Project Management" },
+      { "@type": "EducationalOccupationalCredential", "name": "ZTMM 零信任成熟度評估方法論暨實務成果｜TWISA 第三方專業審查（方法論驗證、實務結果驗證）", "identifier": "TWISA-20261109-01", "credentialCategory": "Third-party Methodology & Practical Results Validation", "recognizedBy": { "@type": "Organization", "name": "台灣資訊安全協會（TWISA）" }, "url": "https://albert0605.github.io/zero-trust/#twisa-ztmm" }
     ],
     "sameAs": [
       "https://www.linkedin.com/in/albert-a-y-liu（劉安宇）-629510242",
@@ -148,6 +153,7 @@ h2::before{content:'';position:absolute;width:18px;height:18px;top:50%;left:-4px
       <nav class="hidden items-center gap-6 text-sm font-medium text-slate-600 md:flex">
         <a href="#about" class="hover:text-sky-700 transition-colors">關於我</a>
         <a href="#certifications" class="hover:text-sky-700 transition-colors">專業認證</a>
+        <a href="#zero-trust" class="hover:text-sky-700 transition-colors">零信任成果</a>
         <a href="#portfolio" class="hover:text-sky-700 transition-colors">代表實績</a>
         <a href="#talks" class="hover:text-sky-700 transition-colors">公開演講</a>
       </nav>
@@ -168,6 +174,7 @@ h2::before{content:'';position:absolute;width:18px;height:18px;top:50%;left:-4px
       <div class="flex flex-col gap-2 text-sm font-medium text-slate-700">
         <a href="#about" class="rounded-md px-2 py-1.5 hover:bg-slate-100">關於我</a>
         <a href="#certifications" class="rounded-md px-2 py-1.5 hover:bg-slate-100">專業認證</a>
+        <a href="#zero-trust" class="rounded-md px-2 py-1.5 hover:bg-slate-100">零信任成果</a>
         <a href="#portfolio" class="rounded-md px-2 py-1.5 hover:bg-slate-100">代表實績</a>
         <a href="#talks" class="rounded-md px-2 py-1.5 hover:bg-slate-100">公開演講</a>
       </div>
@@ -380,6 +387,38 @@ h2::before{content:'';position:absolute;width:18px;height:18px;top:50%;left:-4px
           <h3 class="mt-1 text-base font-bold text-slate-900">原廠技術認證</h3>
           <p class="mt-1 text-xs text-slate-600">Check Point CCSE / CCTE、Palo Alto PCNSE、Illumio、Proofpoint AI Agent / AI Data Security、OPSWAT、Claroty、Recorded Future、AWS Security Specialty、Zscaler ZTCA 等原廠技術認證，以及 CEH、PenTest+。</p>
         </div>
+      </div>
+    </section>
+
+    <!-- Zero Trust Patent & Third-party Validation -->
+    <section id="zero-trust" class="space-y-5">
+      <div>
+        <h2 class="text-xl font-bold text-slate-900 sm:text-2xl">零信任專利與第三方驗證</h2>
+        <p class="mt-1 text-sm text-slate-600">技術創新 × 治理方法：業務風險驅動的動態驗證技術，與可量測的零信任成熟度評估方法論</p>
+      </div>
+
+      <div class="grid gap-5 md:grid-cols-2">
+        <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="rounded-full bg-sky-50 px-3 py-1 text-xs font-semibold text-sky-800">中華民國發明專利</span>
+            <span class="rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-800">I942289</span>
+          </div>
+          <h3 class="mt-3 text-lg font-bold text-slate-900">業務風險驅動之零信任動態驗證技術</h3>
+          <p class="mt-1 text-xs font-medium text-teal-700">Risk-Adaptive Zero Trust Authentication · 2026/10/11 發證</p>
+          <p class="mt-3 text-sm text-slate-600">依業務操作風險即時觸發零信任引擎、動態調整驗證強度，讓信任評估延伸到每一次敏感操作。</p>
+          <a href="/zero-trust/#patent-I942289" class="mt-4 inline-block text-xs font-semibold text-sky-700 hover:underline">查看專利詳情 →</a>
+        </article>
+
+        <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-800">TWISA 第三方專業審查</span>
+            <span class="rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-800">雙項通過</span>
+          </div>
+          <h3 class="mt-3 text-lg font-bold text-slate-900">ZTMM 零信任成熟度評估方法論暨實務成果</h3>
+          <p class="mt-1 text-xs font-medium text-teal-700">方法論驗證 ✔ · 實務結果驗證 ✔ · TWISA-20261109-01</p>
+          <p class="mt-3 text-sm text-slate-600">擔任方法論設計者，建立評估架構、評分機制與實務驗證方法，成果獲台灣資訊安全協會肯定。</p>
+          <a href="/zero-trust/#twisa-ztmm" class="mt-4 inline-block text-xs font-semibold text-sky-700 hover:underline">查看驗證詳情 →</a>
+        </article>
       </div>
     </section>
 
