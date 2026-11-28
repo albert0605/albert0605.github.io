@@ -55,6 +55,11 @@
       { "@type": "EducationalOccupationalCredential", "name": "CISA", "credentialCategory": "Information Systems Audit" },
       { "@type": "EducationalOccupationalCredential", "name": "CISM", "credentialCategory": "Information Security Management" },
       { "@type": "EducationalOccupationalCredential", "name": "CompTIA SecurityX", "credentialCategory": "Security Architecture & Engineering" },
+      { "@type": "EducationalOccupationalCredential", "name": "CCSP", "credentialCategory": "Cloud Security" },
+      { "@type": "EducationalOccupationalCredential", "name": "ISO/IEC 42001 Lead Auditor (AIMS)", "credentialCategory": "AI Governance & Audit" },
+      { "@type": "EducationalOccupationalCredential", "name": "ISO/IEC 27001 Lead Auditor", "credentialCategory": "Information Security Audit" },
+      { "@type": "EducationalOccupationalCredential", "name": "CompTIA SecAI+", "credentialCategory": "AI Security" },
+      { "@type": "EducationalOccupationalCredential", "name": "Certified Threat Intelligence Analyst (CTIA)", "credentialCategory": "Threat Intelligence" },
       { "@type": "EducationalOccupationalCredential", "name": "CCIE Enterprise", "credentialCategory": "Networking Architecture" },
       { "@type": "EducationalOccupationalCredential", "name": "PMP", "credentialCategory": "Project Management" },
       { "@type": "EducationalOccupationalCredential", "name": "PMI-ACP", "credentialCategory": "Agile Project Management" }
@@ -247,7 +252,7 @@
           <p class="mt-1 text-sm text-slate-600">涵蓋資安管理、稽核、企業網路、專案管理與 AI 安全領域（部分證照英文登錄名為 <code class="rounded bg-slate-200/70 px-1.5 py-0.5 text-xs font-mono text-slate-800">ANYU LIU</code>）</p>
         </div>
         <div id="certFilterGroup" class="flex flex-wrap gap-1.5">
-          <button type="button" data-filter="all" class="cert-filter-btn rounded-lg bg-slate-900 px-3 py-1.5 text-xs font-semibold text-white transition-colors">全部 (8)</button>
+          <button type="button" data-filter="all" class="cert-filter-btn rounded-lg bg-slate-900 px-3 py-1.5 text-xs font-semibold text-white transition-colors">全部 (15)</button>
           <button type="button" data-filter="security" class="cert-filter-btn rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-50 transition-colors">資安合規與稽核</button>
           <button type="button" data-filter="network" class="cert-filter-btn rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-50 transition-colors">網路與架構</button>
           <button type="button" data-filter="ai-pm" class="cert-filter-btn rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-50 transition-colors">AI 與專案管理</button>
@@ -271,34 +276,64 @@
           <p class="mt-1 text-xs text-slate-600">國際資訊安全經理人，聚焦企業資安治理與事件應變策略。</p>
         </div>
         <div class="cert-card rounded-xl border border-slate-200 bg-white p-4 shadow-sm" data-category="security">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-sky-700">ISC2</span>
+          <h3 class="mt-1 text-base font-bold text-slate-900">CCSP</h3>
+          <p class="mt-1 text-xs text-slate-600">雲端資安專業認證，涵蓋雲端架構安全、資料保護與雲端合規治理。</p>
+        </div>
+        <div class="cert-card rounded-xl border border-slate-200 bg-white p-4 shadow-sm" data-category="security">
           <span class="text-[11px] font-bold uppercase tracking-wider text-sky-700">CompTIA</span>
           <h3 class="mt-1 text-base font-bold text-slate-900">SecurityX</h3>
           <p class="mt-1 text-xs text-slate-600">進階資安架構與工程實作認證，涵蓋安全架構設計、維運治理與風險導向的資安決策。</p>
         </div>
+        <div class="cert-card rounded-xl border border-slate-200 bg-white p-4 shadow-sm" data-category="security">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-sky-700">ISO/IEC 42001</span>
+          <h3 class="mt-1 text-base font-bold text-slate-900">AIMS Lead Auditor</h3>
+          <p class="mt-1 text-xs text-slate-600">AI 管理系統主導稽核員，協助企業建立可稽核、可問責的 AI 治理制度。</p>
+        </div>
+        <div class="cert-card rounded-xl border border-slate-200 bg-white p-4 shadow-sm" data-category="security">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-sky-700">ISO/IEC 27001</span>
+          <h3 class="mt-1 text-base font-bold text-slate-900">ISMS Lead Auditor</h3>
+          <p class="mt-1 text-xs text-slate-600">資訊安全管理系統主導稽核員，主導 ISMS 稽核規劃、執行與持續改善。</p>
+        </div>
+        <div class="cert-card rounded-xl border border-slate-200 bg-white p-4 shadow-sm" data-category="ai-pm">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-sky-700">CompTIA · 2026</span>
+          <h3 class="mt-1 text-base font-bold text-slate-900">SecAI+</h3>
+          <p class="mt-1 text-xs text-slate-600">中立 AI 安全認證，涵蓋 AI 系統防護、AI 風險治理與 AI 賦能的資安維運。</p>
+        </div>
+        <div class="cert-card rounded-xl border border-slate-200 bg-white p-4 shadow-sm" data-category="security">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-sky-700">EC-Council · 2026</span>
+          <h3 class="mt-1 text-base font-bold text-slate-900">CTIA</h3>
+          <p class="mt-1 text-xs text-slate-600">威脅情資分析師認證，涵蓋情資蒐集、分析與情資驅動的防禦決策。</p>
+        </div>
         <div class="cert-card rounded-xl border border-slate-200 bg-white p-4 shadow-sm" data-category="network">
-          <span class="text-[11px] font-bold uppercase tracking-wider text-indigo-700">Cisco</span>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-sky-700">Oracle · 2026</span>
+          <h3 class="mt-1 text-base font-bold text-slate-900">OCI Multicloud Architect Professional</h3>
+          <p class="mt-1 text-xs text-slate-600">多雲架構專業認證，涵蓋跨雲網路、身分整合與多雲安全架構設計。</p>
+        </div>
+        <div class="cert-card rounded-xl border border-slate-200 bg-white p-4 shadow-sm" data-category="network">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-sky-700">Cisco</span>
           <h3 class="mt-1 text-base font-bold text-slate-900">CCIE Enterprise</h3>
           <p class="mt-1 text-xs text-slate-600">專家級企業網路架構認證，奠定網路架構規劃與零信任設計的整合視野。</p>
         </div>
         <div class="cert-card rounded-xl border border-slate-200 bg-white p-4 shadow-sm" data-category="ai-pm">
-          <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">PMI</span>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-sky-700">PMI</span>
           <h3 class="mt-1 text-base font-bold text-slate-900">PMP</h3>
           <p class="mt-1 text-xs text-slate-600">國際專案管理師認證，確保跨部門資安與系統導入如期交付。</p>
         </div>
         <div class="cert-card rounded-xl border border-slate-200 bg-white p-4 shadow-sm" data-category="ai-pm">
-          <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">PMI · 2026</span>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-sky-700">PMI · 2026</span>
           <h3 class="mt-1 text-base font-bold text-slate-900">PMI-ACP</h3>
           <p class="mt-1 text-xs text-slate-600">敏捷專案管理認證，結合敏捷交付節奏應對快速演變的資安需求。</p>
         </div>
         <div class="cert-card rounded-xl border border-slate-200 bg-white p-4 shadow-sm" data-category="ai-pm">
-          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700">Oracle · 2026</span>
-          <h3 class="mt-1 text-base font-bold text-slate-900">Oracle AI Certifications</h3>
-          <p class="mt-1 text-xs text-slate-600">多項 Oracle AI 專業認證，強化企業 AI 應用與資料安全評估能力。</p>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-sky-700">Oracle · 2025</span>
+          <h3 class="mt-1 text-base font-bold text-slate-900">Oracle AI 專業認證</h3>
+          <p class="mt-1 text-xs text-slate-600">OCI Generative AI Professional、AI Vector Search Professional 等多項 Oracle AI 專業認證。</p>
         </div>
-        <div class="cert-card rounded-xl border border-slate-200 bg-white p-4 shadow-sm" data-category="security">
-          <span class="text-[11px] font-bold uppercase tracking-wider text-sky-700">Proofpoint · 2026</span>
-          <h3 class="mt-1 text-base font-bold text-slate-900">Cybersecurity Academy</h3>
-          <p class="mt-1 text-xs text-slate-600">完成 3 項 Proofpoint 資安學院課程認證（累計 9 ISC2 CPE 學分）。</p>
+        <div class="cert-card rounded-xl border border-slate-200 bg-white p-4 shadow-sm" data-category="network">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-sky-700">Vendor Certifications</span>
+          <h3 class="mt-1 text-base font-bold text-slate-900">原廠技術認證</h3>
+          <p class="mt-1 text-xs text-slate-600">Check Point CCSE / CCTE、Palo Alto PCNSE、Illumio、Proofpoint AI Agent / AI Data Security、OPSWAT、Claroty、Recorded Future、AWS Security Specialty、Zscaler ZTCA 等原廠技術認證，以及 CEH、PenTest+。</p>
         </div>
       </div>
     </section>
@@ -433,8 +468,8 @@
           <p class="mt-1 leading-relaxed text-slate-300">建立公開 Repo（例如 <code class="text-white">albert-ay-liu.github.io</code>），將此檔命名為 <code class="text-white">index.html</code> 上傳並於 Settings → Pages 啟用。</p>
         </li>
         <li class="rounded-xl border border-slate-700/80 bg-slate-800/60 p-4">
-          <div class="font-bold text-sky-400">2. 補上 LinkedIn 與 Credly 連結</div>
-          <p class="mt-1 leading-relaxed text-slate-300">在 JSON-LD 的 <code class="text-white">sameAs</code> 陣列加入您的 LinkedIn 與 Credly 公開網址，強化跨平台同名消歧義。</p>
+          <div class="font-bold text-sky-400">2. 補上 LinkedIn 連結</div>
+          <p class="mt-1 leading-relaxed text-slate-300">在 JSON-LD 的 <code class="text-white">sameAs</code> 陣列加入您的 LinkedIn 公開網址，強化跨平台同名消歧義。</p>
         </li>
         <li class="rounded-xl border border-slate-700/80 bg-slate-800/60 p-4">
           <div class="font-bold text-sky-400">3. 提交 Google Search Console</div>
